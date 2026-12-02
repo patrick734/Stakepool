@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    stakepool: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    stakepool: "0xE7c61ea5919b7E44C6C650Cb1209fC364717a80b" as `0x${string}` | "",
+    feeVault: "0x571e328967AAA9529fE657EE081172Cb82512D50" as `0x${string}` | "",
     /** The $STAKE token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Stakepool was deployed at. */
-  deployBlock: 0,
+  deployBlock: 15618542,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {
