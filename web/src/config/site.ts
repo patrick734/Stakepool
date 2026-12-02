@@ -14,7 +14,7 @@ export const SITE = {
     stakepool: "0xE7c61ea5919b7E44C6C650Cb1209fC364717a80b" as `0x${string}` | "",
     feeVault: "0x571e328967AAA9529fE657EE081172Cb82512D50" as `0x${string}` | "",
     /** The $STAKE token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x364e0fccef26d949c863b3eef50a58eddc6a1330" as `0x${string}` | "",
   },
   /** Block Stakepool was deployed at. */
   deployBlock: 15618542,
